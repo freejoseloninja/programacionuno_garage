@@ -1,6 +1,0 @@
-C:\Users\lenovo\Desktop\ESCRITORIO\José ignacio\Evaluaciones\programacion uno\Garage_Data\bin\Release\Garage_Data.dll
-C:\Users\lenovo\Desktop\ESCRITORIO\José ignacio\Evaluaciones\programacion uno\Garage_Data\bin\Release\Garage_Data.pdb
-C:\Users\lenovo\Desktop\ESCRITORIO\José ignacio\Evaluaciones\programacion uno\Garage_Data\obj\Release\Garage_Data.csproj.AssemblyReference.cache
-C:\Users\lenovo\Desktop\ESCRITORIO\José ignacio\Evaluaciones\programacion uno\Garage_Data\obj\Release\Garage_Data.csproj.CoreCompileInputs.cache
-C:\Users\lenovo\Desktop\ESCRITORIO\José ignacio\Evaluaciones\programacion uno\Garage_Data\obj\Release\Garage_Data.dll
-C:\Users\lenovo\Desktop\ESCRITORIO\José ignacio\Evaluaciones\programacion uno\Garage_Data\obj\Release\Garage_Data.pdb

@@ -1,0 +1,18 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build directories
+bin/
+obj/
+publish/
+Debug/
+Release/
+
+# NuGet packages
+packages/
+*.nupkg
+
+# IIS Publish outputs
+*PackageTmp/
